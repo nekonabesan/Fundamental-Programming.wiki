@@ -1,4 +1,9 @@
 <h2>基礎プログラミングおよび演習</h2>
+<div>
+<p><a href="http://kyoumu.office.uec.ac.jp/syllabus/2018/32/32_22019205.html">シラバス</a></p>
+</div>
+<div>
+<h3>授業内容とその進め方 &nbsp; / &nbsp; Course outline and weekly schedule</h3>
 <ul>
 <li><a href="lec001">1 プログラミング入門、様々な誤差</a></li>
 <li>2 分岐と反復、数値積分</li>
@@ -16,3 +21,4 @@
 <li>14 構造体、表と探索</li>
 <li>15 チームによる開発(総合実習)</li>
 </ul>
+</div>
