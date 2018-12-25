@@ -6,7 +6,7 @@
 <h3>授業内容とその進め方 &nbsp; / &nbsp; Course outline and weekly schedule</h3>
 <ul>
 <li><a href="/nekonabesan/fp18/wiki/1-プログラミング入門、様々な誤差">1 プログラミング入門、様々な誤差</a></li>
-<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec002">2 分岐と反復、数値積分</a></li>
+<li><a href="/nekonabesan/fp18/wiki/2-分岐と反復、数値積分">2 分岐と反復、数値積分</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec003">3 制御構造の組合せ、配列とその利用</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec004">4 手続きと抽象化、再帰呼び出し</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec005">5 2次元配列、レコード、画像</a></li>
