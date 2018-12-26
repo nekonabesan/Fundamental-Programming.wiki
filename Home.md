@@ -9,11 +9,11 @@
 <li><a href="/nekonabesan/fp18/wiki/02-分岐と反復、数値積分">02 分岐と反復、数値積分</a></li>
 <li><a href="/nekonabesan/fp18/wiki/03-制御構造;-配列とその利用">03 制御構造の組合せ、配列とその利用</a></li>
 <li><a href="/nekonabesan/fp18/wiki/04-手続きと抽象化;-再帰呼び出し">04 手続きと抽象化、再帰呼び出し</a></li>
-<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec005">5 2次元配列、レコード、画像</a></li>
-<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec006">6 画像の生成(総合実習)</a></li>
-<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec007">7 整列アルゴリズム、計算量</a></li>
-<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec008">8 計算量(2)、乱数とランダム性</a></li>
-<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec009">9 オブジェクト指向</a></li>
+<li><a href="/nekonabesan/fp18/wiki/05-2次元配列;-レコード;-画像">05 2次元配列、レコード、画像</a></li>
+<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec006">06 画像の生成(総合実習)</a></li>
+<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec007">07 整列アルゴリズム、計算量</a></li>
+<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec008">08 計算量(2)、乱数とランダム性</a></li>
+<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec009">09 オブジェクト指向</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec010">10 動的データ構造、情報隠蔽</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec011">11 型と宣言、f(x) = 0 の求解</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec012">12 さまざなな型、動的計画法</a></li>
