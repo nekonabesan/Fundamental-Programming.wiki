@@ -1,6 +1,7 @@
-<h2>基礎プログラミングおよび演習</h2>
+<h2>H30年度、後学期基礎プログラミングおよび演習</h2>
 <div>
 <p><a href="http://kyoumu.office.uec.ac.jp/syllabus/2018/32/32_22019205.html">シラバス</a></p>
+<p><a href="https://joho.g-edu.uec.ac.jp/joho/fp2018/">概要<a></p>
 </div>
 <div>
 <h3>授業内容とその進め方 &nbsp; / &nbsp; Course outline and weekly schedule</h3>
