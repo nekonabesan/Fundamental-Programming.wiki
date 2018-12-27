@@ -10,7 +10,7 @@
 <li><a href="/nekonabesan/fp18/wiki/03-制御構造;-配列とその利用">03 制御構造の組合せ、配列とその利用</a></li>
 <li><a href="/nekonabesan/fp18/wiki/04-手続きと抽象化;-再帰呼び出し">04 手続きと抽象化、再帰呼び出し</a></li>
 <li><a href="/nekonabesan/fp18/wiki/05-2次元配列;-レコード;-画像">05 2次元配列、レコード、画像</a></li>
-<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec006">06 画像の生成(総合実習)</a></li>
+<li><a href="/nekonabesan/fp18/wiki/06-画像の生成(総合実習)">06 画像の生成(総合実習)</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec007">07 整列アルゴリズム、計算量</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec008">08 計算量(2)、乱数とランダム性</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec009">09 オブジェクト指向</a></li>
