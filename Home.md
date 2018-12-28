@@ -18,7 +18,7 @@
 <li><a href="/nekonabesan/Fundamental-Programming/wiki/10-動的データ構造;-情報隠蔽">10 動的データ構造、情報隠蔽</a></li>
 <li><a href="/nekonabesan/Fundamental-Programming/wiki/11-C言語入門;-f(x)=0の求解">11 型と宣言、f(x) = 0 の求解</a></li>
 <li><a href="/nekonabesan/Fundamental-Programming/wiki/12-さまざまな型;-動的計画法">12 さまざなな型、動的計画法</a></li>
-<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec013">13 文字列の操作、パターン探索</a></li>
+<li><a href="/nekonabesan/Fundamental-Programming/wiki/13-文字列の操作;-2次元配列(2)">13 文字列の操作、パターン探索</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec014">14 構造体、表と探索</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec015">15 チームによる開発(総合実習)</a></li>
 </ul>
