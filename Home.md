@@ -15,7 +15,7 @@
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec007">07 整列アルゴリズム、計算量</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec008">08 計算量(2)、乱数とランダム性</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec009">09 オブジェクト指向</a></li>
-<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec010">10 動的データ構造、情報隠蔽</a></li>
+<li><a href="/nekonabesan/Fundamental-Programming/wiki/10-動的データ構造;-情報隠蔽">10 動的データ構造、情報隠蔽</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec011">11 型と宣言、f(x) = 0 の求解</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec012">12 さまざなな型、動的計画法</a></li>
 <li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec013">13 文字列の操作、パターン探索</a></li>
