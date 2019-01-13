@@ -20,6 +20,6 @@
 <li><a href="/nekonabesan/Fundamental-Programming/wiki/12-さまざまな型;-動的計画法">12 さまざなな型、動的計画法</a></li>
 <li><a href="/nekonabesan/Fundamental-Programming/wiki/13-文字列の操作;-2次元配列(2)">13 文字列の操作、パターン探索</a></li>
 <li><a href="/nekonabesan/Fundamental-Programming/wiki/14-構造体;-動的データ構造(2)">14 構造体、表と探索</a></li>
-<li><a href="https://github.com/nekonabesan/fp18/tree/develop/lec015">15 チームによる開発(総合実習)</a></li>
+<li><a href="/nekonabesan/Fundamental-Programming/wiki/15-チームによるソフトウェア開発(総合実習)">15 チームによる開発(総合実習)</a></li>
 </ul>
 </div>
